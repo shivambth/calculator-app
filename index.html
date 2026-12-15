@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="calculator-container">
+        <div class="calculator-header">
+            <h1>Calculator</h1>
+            <div class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+            </div>
+        </div>
+
+        <div class="display-container">
+            <div class="history-panel" id="historyPanel">
+                <div class="history-header">
+                    <span>History</span>
+                    <button class="clear-history" id="clearHistory" aria-label="Clear history">Clear</button>
+                </div>
+                <div class="history-list" id="historyList"></div>
+            </div>
+            <div class="main-display">
+                <div class="expression-display" id="expressionDisplay"></div>
+                <div class="result-display" id="resultDisplay">0</div>
+            </div>
+        </div>
+
+        <div class="keypad">
+            <div class="function-row">
+                <button class="btn function" data-action="clear" aria-label="Clear all">AC</button>
+                <button class="btn function" data-action="delete" aria-label="Delete last character">DEL</button>
+                <button class="btn function" data-action="percent" aria-label="Percent">%</button>
+                <button class="btn operator" data-action="divide" aria-label="Divide">÷</button>
+            </div>
+            <div class="number-row">
+                <button class="btn number" data-value="7" aria-label="7">7</button>
+                <button class="btn number" data-value="8" aria-label="8">8</button>
+                <button class="btn number" data-value="9" aria-label="9">9</button>
+                <button class="btn operator" data-action="multiply" aria-label="Multiply">×</button>
+            </div>
+            <div class="number-row">
+                <button class="btn number" data-value="4" aria-label="4">4</button>
+                <button class="btn number" data-value="5" aria-label="5">5</button>
+                <button class="btn number" data-value="6" aria-label="6">6</button>
+                <button class="btn operator" data-action="subtract" aria-label="Subtract">−</button>
+            </div>
+            <div class="number-row">
+                <button class="btn number" data-value="1" aria-label="1">1</button>
+                <button class="btn number" data-value="2" aria-label="2">2</button>
+                <button class="btn number" data-value="3" aria-label="3">3</button>
+                <button class="btn operator" data-action="add" aria-label="Add">+</button>
+            </div>
+            <div class="number-row">
+                <button class="btn number" data-value="0" aria-label="0">0</button>
+                <button class="btn number" data-value="." aria-label="Decimal point">.</button>
+                <button class="btn equals" data-action="equals" aria-label="Calculate result">=</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
